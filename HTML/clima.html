@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatura</title>
+
+    <link rel="stylesheet" href="../CSS/clima.css">
+    <script src="../JS/clima.js" defer></script>
+
+</head>
+
+<body>
+    <div class="caixa">
+
+        <h1>Temperatura</h1>
+        
+        <img src="" alt="" id="img">
+        
+        <label for="cidade">Informe a Cidade:</label>
+        <input type="text" name="cidade" id="cidade">
+
+        
+        
+        <label for="temperatura">Temperatura Máxima:</label>
+        <input type="text" name="temperatura" id="maxima" readonly>
+
+         <label for="temperatura">Temperatura Mínima:</label>
+        <input type="text" name="temperatura" id="minima"readonly>
+
+        
+        
+        <label for="vento">Velocidade Do Vento:</label>
+        <input type="text" name="vento" id="vento"readonly>
+
+        <label for="ar">Umidade Do Ar:</label>
+        <input type="text" name="ar" id="ar"readonly>
+        
+        
+        
+        <button onclick="vertemperatura()">Ver Clima</button>
+        
+
+        
+    
+   
+    </div>
+
+    
+</body>
+
+</html>
